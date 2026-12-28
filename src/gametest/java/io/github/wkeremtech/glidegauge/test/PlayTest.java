@@ -30,7 +30,7 @@ public final class PlayTest implements FabricClientGameTest {
             check(context.computeOnClient(mc -> GlideGauge.panel()) == null, "nothing is shown on the ground");
             server.runCommand("tp @p ~ ~120 ~ 0 20");
             context.waitTicks(8);
-            context.getInput().pressKey(options -> options.keyJump);
+            context.getInput().holdKeyFor(options -> options.keyJump, 3);
             context.waitFor(mc -> mc.player.isFallFlying());
             context.waitTicks(25);
             GlideGauge.Panel panel = context.computeOnClient(mc -> GlideGauge.panel());
