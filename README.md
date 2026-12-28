@@ -4,6 +4,8 @@
 
 A small instrument panel for elytra flights: speed, height, rockets and how long your wings will last.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Shows up when you glide and goes away when you land.
