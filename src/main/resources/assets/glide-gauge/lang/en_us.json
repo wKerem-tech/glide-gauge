@@ -1,0 +1,7 @@
+{
+  "glide-gauge.speed": "%s m/s",
+  "glide-gauge.up": "%s m up",
+  "glide-gauge.wings": "wings %s",
+  "glide-gauge.pull": "PULL UP!",
+  "glide-gauge.worn": "Your wings last less than a minute!"
+}

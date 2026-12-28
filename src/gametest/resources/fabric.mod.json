@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "glide-gauge-test",
+  "version": "1.0.0",
+  "name": "Glide Gauge play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.glidegauge.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "glide-gauge": "*"
+  }
+}

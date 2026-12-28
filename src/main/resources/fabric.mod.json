@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "glide-gauge",
+  "version": "${version}",
+  "name": "Glide Gauge",
+  "description": "A small instrument panel for elytra flights: speed, height, rockets and how long your wings will last.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/glide-gauge",
+    "sources": "https://github.com/wKerem-tech/glide-gauge",
+    "issues": "https://github.com/wKerem-tech/glide-gauge/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/glide-gauge/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.glidegauge.GlideGauge"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
